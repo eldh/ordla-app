@@ -144,6 +144,10 @@ function WordGame(props: GameProps) {
             state.currentTry.length === 5 &&
             words.indexOf(state.currentTry) > -1;
           if (isAWord) {
+            // Not `word`: React can run this before `word` below is assigned.
+            const tryCount = state.tries.length + 1;
+            const won = state.currentTry === state.word;
+            const lost = !won && tryCount === 6;
             emitEffect(() => {
               setTries((t) => [...t, state.currentTry]);
               const t1 = setTimeout(() => {
@@ -178,7 +182,10 @@ function WordGame(props: GameProps) {
               ...state,
               currentTry: "",
               tries: [...state.tries, state.currentTry],
-              results: { ...state.results, [word]: state.tries.length + 1 },
+              results:
+                won || lost
+                  ? { ...state.results, [state.word]: won ? tryCount : 0 }
+                  : state.results,
             };
           } else if (state.currentTry.length === 5) {
             emitEffect(() => {
@@ -365,7 +372,7 @@ function NotAWordWarning({ visible }: { visible: boolean }) {
           parses the color object ("Invalid color value: [object Object]"). */}
       <Animated.View style={animatedStyle}>
         <View style={styles.warning}>
-          <Text>Ordet finns inte inte med i ordlistan.</Text>
+          <Text>Ordet finns inte med i ordlistan.</Text>
         </View>
       </Animated.View>
     </View>

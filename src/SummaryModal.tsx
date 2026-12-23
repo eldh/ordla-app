@@ -22,15 +22,14 @@ export function SummaryModal({
   word: string;
   results: Record<string, number>;
 }) {
-  const guessDistribution = Object.values(results).reduce(
-    (memo, v) => {
-      memo[v - 1] = memo[v - 1] + 1;
-      return [...memo];
-    },
-    [0, 0, 0, 0, 0, 0]
+  // A lost game is stored as 0.
+  const wins = Object.values(results).filter((v) => v > 0);
+  const winCount = wins.length;
+  const guessDistribution = [1, 2, 3, 4, 5, 6].map(
+    (i) => wins.filter((v) => v === i).length
   );
-  const maxWins = Math.max(...guessDistribution);
-  const winCount = Object.values(results).filter((v) => v > 0).length;
+  // At least 1, so that the bar widths are valid before the first win.
+  const maxWins = Math.max(1, ...guessDistribution);
   return (
     <Modal visible animationType="slide" presentationStyle="pageSheet">
       <View style={styles.content}>

@@ -37,7 +37,7 @@ export function Help({}: {}) {
           <Example word="sneda" guess="sjung" />
           <Spacer />
           <RNText>
-            <Text>I examplet ovan är</Text>
+            <Text>I exemplet ovan är</Text>
             <B> S</B>
             <Text> på rätt plats i ordet och </Text>
             <B>N </B>
