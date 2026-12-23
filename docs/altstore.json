@@ -1,0 +1,32 @@
+{
+  "name": "Ordla",
+  "subtitle": "Ett nytt svenskt ord varje dag.",
+  "description": "Ordla är ett dagligt ordspel på svenska. Gissa ordet på sex försök.",
+  "iconURL": "https://eldh.github.io/ordla-app/icon.png",
+  "website": "https://eldh.github.io/ordla-app/",
+  "tintColor": "#00B200",
+  "nsfw": false,
+  "apps": [
+    {
+      "name": "Ordla",
+      "bundleIdentifier": "com.eldh.ordla",
+      "developerName": "eldh",
+      "subtitle": "Ett nytt svenskt ord varje dag.",
+      "localizedDescription": "Ordla är ett dagligt ordspel på svenska.\n\nDu har sex försök på dig att gissa ett ord med fem bokstäver. Efter varje gissning visar brickorna vilka bokstäver som är rätt och vilka som är på fel plats.\n\n• Ett nytt ord varje dag\n• Statistik över dina gissningar\n• Dela ditt resultat utan att avslöja ordet\n• Ljust och mörkt läge\n• Ingen reklam, inget konto och ingen spårning",
+      "iconURL": "https://eldh.github.io/ordla-app/icon.png",
+      "tintColor": "#00B200",
+      "category": "games",
+      "screenshots": [
+        "https://eldh.github.io/ordla-app/screenshots/1-game.jpg",
+        "https://eldh.github.io/ordla-app/screenshots/2-stats.jpg",
+        "https://eldh.github.io/ordla-app/screenshots/3-dark.jpg"
+      ],
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}

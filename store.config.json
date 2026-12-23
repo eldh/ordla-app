@@ -1,0 +1,18 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "copyright": "2026 eldh",
+    "categories": [["GAMES", "GAMES_WORD", "GAMES_PUZZLE"]],
+    "info": {
+      "sv": {
+        "title": "Ordla",
+        "subtitle": "Ett nytt svenskt ord varje dag",
+        "description": "Ordla är ett dagligt ordspel på svenska.\n\nDu har sex försök på dig att gissa ett ord med fem bokstäver. Efter varje gissning visar brickorna vilka bokstäver som är rätt och vilka som är på fel plats.\n\n• Ett nytt ord varje dag\n• Statistik över dina gissningar\n• Dela ditt resultat utan att avslöja ordet\n• Ljust och mörkt läge\n• Ingen reklam, inget konto och ingen spårning",
+        "keywords": ["ordspel", "ord", "svenska", "pussel", "gissa", "dagligt"],
+        "supportUrl": "https://eldh.github.io/ordla-app/#support",
+        "marketingUrl": "https://eldh.github.io/ordla-app/",
+        "privacyPolicyUrl": "https://eldh.github.io/ordla-app/#privacy"
+      }
+    }
+  }
+}
